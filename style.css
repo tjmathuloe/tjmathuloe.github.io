@@ -14,8 +14,8 @@ a:hover { color:var(--ink); }
 .portrait { width:100%; height:auto; aspect-ratio:7/8; object-fit:cover; display:block; }
 .links { display:flex; gap:.75rem; }
 .intro .links { padding-top:.5rem; }
-.links a { display:block; padding:.3rem; color:#000; background:#fff; border-radius:4px; }
-.links a:hover { background:var(--tint); }
+.links a { display:block; padding:.25rem 0; color:var(--tint); }
+.links a:hover { color:#fff; }
 .links svg { display:block; width:1.625rem; height:1.625rem; fill:currentColor; }
 
 h1,h2 { font-weight:300; line-height:1.15; text-wrap:balance; }
