@@ -29,7 +29,7 @@ nav a { display:block; padding:1.1rem 0; color:var(--ink); font-weight:600; font
 nav a:hover { color:var(--accent); }
 
 section { padding-block:3.5rem; border-bottom:1px solid var(--line); }
-section p { margin:0 0 1.25rem; max-width:46rem; }
+section p { margin:0 0 1.25rem; }
 section article p { margin:0; }
 section > :last-child { margin-bottom:0; }
 strong { font-weight:600; }
