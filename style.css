@@ -11,8 +11,7 @@ a:hover { color:var(--ink); }
 
 .intro { display:grid; grid-template-columns:13rem 1fr; gap:2.5rem; padding-block:4rem; }
 .intro p { margin:0; }
-.portrait { width:100%; aspect-ratio:7/8; object-fit:cover; display:block; }
-.monogram { display:grid; place-items:center; background:var(--accent); color:#fff; font-size:4rem; font-weight:300; }
+.portrait { width:100%; height:auto; aspect-ratio:7/8; object-fit:cover; display:block; }
 .links { display:flex; flex-wrap:wrap; gap:.25rem 1.25rem; padding-top:.5rem; }
 
 h1,h2 { font-weight:300; line-height:1.15; text-wrap:balance; }
